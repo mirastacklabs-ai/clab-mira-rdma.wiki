@@ -8,7 +8,7 @@ RDMA stack; switch silicon is simulated.
 telemetry and dashboards, `mira-traffic` and a simulated InfiniBand fabric, checked on arm64 and amd64 lab VMs. Start with
 [Install](Install) and [Getting started](Getting-started); see the [Changelog](Changelog) for what is in each release.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/architecture.dark.svg"><img alt="Isometric diagram: RDMA hosts connected through a simulated lossless switch, with telemetry, showing incast, ECN and CNP feedback, and PFC pause." src="images/architecture.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/mirastacklabs-ai/clab-mira-rdma/images/architecture.dark.svg"><img alt="Isometric diagram: RDMA hosts connected through a simulated lossless switch, with telemetry, showing incast, ECN and CNP feedback, and PFC pause." src="https://raw.githubusercontent.com/wiki/mirastacklabs-ai/clab-mira-rdma/images/architecture.svg"></picture>
 
 *Platform architecture.*
 
