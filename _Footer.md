@@ -1,1 +1,1 @@
-Generated from [`docs/`](https://github.com/mirastacklabs-ai/clab-mira-rdma/tree/main/docs) in the repository at `main` (commit `34f3bc7`). Do not edit here: the next release overwrites this wiki. Propose changes by pull request to `docs/`.
+Generated from [`docs/`](https://github.com/mirastacklabs-ai/clab-mira-rdma/tree/main/docs) in the repository at `main` (commit `7e9131e`). Do not edit here: the next release overwrites this wiki. Propose changes by pull request to `docs/`.
