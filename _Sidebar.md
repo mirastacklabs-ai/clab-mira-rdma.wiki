@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Getting started](Getting-started)
+- [AI tutor](AI-tutor)
 - **Install**
   - [Install](Install)
   - [macOS (Colima VMs)](Install-macOS-Colima-VMs)
